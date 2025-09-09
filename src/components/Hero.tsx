@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { PlayCircle, ArrowRight, Shield } from "lucide-react";
+import { PlayCircle, ArrowRight, Shield, MessageSquare } from "lucide-react";
 
 const Hero = () => {
   return (
